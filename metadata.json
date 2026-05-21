@@ -1,0 +1,6 @@
+{
+  "name": "SyncRoom",
+  "description": "A modern, real-time synchronized video watch party application. Create rooms, invite friends, and watch videos together with live chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
